@@ -43,6 +43,29 @@
    ],
    "notes": "Primera publicación en el catálogo",
    "min": "1.13"
+  },
+  {
+   "id": "otan-c1",
+   "area": "La OTAN",
+   "title": "Conociendo la OTAN",
+   "desc": "Qué es la OTAN, por qué nació, cómo decide, cómo defiende, quién la paga, qué papel tiene España y qué debates marcan su futuro.",
+   "lessons": 24,
+   "version": 1,
+   "size": 328077,
+   "sha256": "dd4b124d5d217587bf1bbf36617a63b4417d6cf542c46dda1d5d535eba6bc220",
+   "file": "cursos/otan-c1-v1.json",
+   "colors": [
+    "#004990",
+    "#8c5a2b",
+    "#2e8b57",
+    "#6a3d9a",
+    "#c8102e",
+    "#c75b12",
+    "#9a6b00",
+    "#3a6b7e"
+   ],
+   "notes": "Primera publicación en el catálogo",
+   "min": "1.13"
   }
  ],
  "updated": "2026-12-29"
