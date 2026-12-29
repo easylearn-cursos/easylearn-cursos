@@ -167,6 +167,28 @@
     "Los grandes debates",
     "Hacia dónde va, y caso final: la noche del Consejo"
    ]
+  },
+  {
+   "id": "onu-c1",
+   "area": "La ONU",
+   "title": "Conociendo la ONU",
+   "desc": "Qué es la ONU, por qué nació, qué hace cada una de sus partes, cómo decide, quién la paga, qué papel tiene España y qué debates marcan su futuro.",
+   "lessons": 23,
+   "version": 1,
+   "size": 291329,
+   "sha256": "d43602b69e575baffe32abbfd7d10f990cd7c765e173135b869bdbd965819f79",
+   "file": "cursos/onu-c1-v1.json",
+   "colors": [
+    "#1f6fa8",
+    "#6a3d9a",
+    "#2e8b57",
+    "#c8102e",
+    "#c75b12",
+    "#9a6b00",
+    "#3a6b7e"
+   ],
+   "notes": "Primera publicación en el catálogo",
+   "min": "1.13"
   }
  ],
  "updated": "2026-12-29"
