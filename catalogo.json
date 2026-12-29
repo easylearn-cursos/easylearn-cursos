@@ -1,0 +1,29 @@
+{
+ "eco_catalog": 1,
+ "courses": [
+  {
+   "id": "eco-dummies-c1",
+   "area": "Economía para dummies",
+   "title": "Curso 1: Fundamentos",
+   "desc": "Fundamentos de micro y macroeconomía: escasez y coste de oportunidad, cómo funcionan los mercados y se forman los precios, costes y competencia en la empresa, fallos de mercado, PIB, inflación y desempleo, dinero y bancos centrales, impuestos y deuda pública, y comercio internacional.",
+   "lessons": 29,
+   "version": 2,
+   "size": 214034,
+   "sha256": "ae513e4fdf8e4b5f8c88d7e359da90b3b674a2e178209fa3fb06b30ec700c5ca",
+   "file": "cursos/eco-dummies-c1-v2.json",
+   "colors": [
+    "#e4002b",
+    "#0067c5",
+    "#00965e",
+    "#e08a00",
+    "#7b3fb0",
+    "#00909a",
+    "#c8407f",
+    "#8a5a2b"
+   ],
+   "notes": "Primera publicación en el catálogo",
+   "min": "1.13"
+  }
+ ],
+ "updated": "2026-12-29"
+}
