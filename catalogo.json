@@ -23,6 +23,26 @@
    ],
    "notes": "Primera publicación en el catálogo",
    "min": "1.13"
+  },
+  {
+   "id": "baloncesto-c1",
+   "area": "Fundamentos del baloncesto",
+   "title": "Curso 1: Reglas desde cero",
+   "desc": "Las reglas del baloncesto FIBA 2026 explicadas desde cero para ver y jugar partidos: tiempo, puntos, violaciones, faltas, árbitros y diferencias con la NBA.",
+   "lessons": 12,
+   "version": 1,
+   "size": 175724,
+   "sha256": "1cc32f1f9f8de3ea8a4a2bf94cfc96e0ef5e9387afa468e545ff168ae341dbc7",
+   "file": "cursos/baloncesto-c1-v1.json",
+   "colors": [
+    "#e87722",
+    "#0067a5",
+    "#2e8b57",
+    "#c8102e",
+    "#6a3d9a"
+   ],
+   "notes": "Primera publicación en el catálogo",
+   "min": "1.13"
   }
  ],
  "updated": "2026-12-29"
