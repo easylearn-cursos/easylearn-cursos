@@ -84,7 +84,30 @@
     "#6a3d9a"
    ],
    "notes": "Primera publicación en el catálogo",
-   "min": "1.13"
+   "min": "1.13",
+   "tags": [
+    "Deporte",
+    "baloncesto",
+    "reglas",
+    "faltas",
+    "árbitros",
+    "FIBA",
+    "NBA"
+   ],
+   "topics": [
+    "La pista, los equipos y el balón",
+    "El reloj: cuartos, prórrogas y tiempos muertos",
+    "Cómo se anota: 1, 2 y 3 puntos",
+    "Salto inicial, posesión alterna y saques",
+    "Las reglas de tiempo: 24, 14, 8, 5 y 3 segundos",
+    "Botar y moverse: pasos, dobles y paso cero",
+    "Campo atrás, fuera, interposición e interferencia",
+    "El contacto: cilindro, carga y bloqueo",
+    "Penalizaciones: faltas de jugador y de equipo",
+    "Faltas especiales: técnica, disruptiva, flagrante y descalificante",
+    "Los árbitros, la mesa y el vídeo",
+    "Qué cambia en la NBA"
+   ]
   },
   {
    "id": "otan-c1",
@@ -107,7 +130,43 @@
     "#3a6b7e"
    ],
    "notes": "Primera publicación en el catálogo",
-   "min": "1.13"
+   "min": "1.13",
+   "tags": [
+    "Sociedad y mundo",
+    "OTAN",
+    "defensa",
+    "seguridad",
+    "geopolítica",
+    "Europa",
+    "Estados Unidos",
+    "Ucrania"
+   ],
+   "topics": [
+    "Qué es la OTAN y qué no es",
+    "1945-1949: por qué nace la Alianza",
+    "El Tratado de Washington, artículo a artículo",
+    "El artículo 5: a qué obliga y a qué no",
+    "La Guerra Fría: disuasión, Pacto de Varsovia y Francia",
+    "1991-2001: sin enemigo, Bosnia y Kosovo",
+    "2001-2021: 11-S, Afganistán y Libia",
+    "De Crimea 2014 a hoy: vuelve la defensa colectiva",
+    "Los 32 aliados y las oleadas de ampliación",
+    "Cómo se entra y cómo se sale",
+    "Los socios: Ucrania, la UE y el resto del mundo",
+    "El Consejo, el secretario general y la sede",
+    "El consenso: decidir entre 32 sin votar",
+    "La estructura militar: Comité Militar, SACEUR y mandos",
+    "De quién son las tropas: flanco este, policía aérea y planes",
+    "La disuasión nuclear",
+    "Ciberataques, espacio, sabotajes y drones",
+    "Operaciones y misiones: Kosovo, Mediterráneo, Irak",
+    "El presupuesto común: quién paga qué",
+    "Del 2 % al 5 %: el gasto en defensa",
+    "De 1982 al referéndum de 1986 y la integración militar",
+    "España hoy: bases, misiones y Ceuta y Melilla",
+    "Los grandes debates",
+    "Hacia dónde va, y caso final: la noche del Consejo"
+   ]
   }
  ],
  "updated": "2026-12-29"
