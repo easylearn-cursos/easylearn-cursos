@@ -227,10 +227,10 @@
    ]
   }
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "app": {
-  "version": "1.13",
-  "url": "https://easylearn-cursos.github.io/easylearn-cursos/app/EasyLearn-1.13.apk",
-  "notes": "Catálogo de cursos, buscador, sugerencias y tutorial"
+  "version": "1.14",
+  "url": "https://easylearn-cursos.github.io/easylearn-cursos/app/EasyLearn-1.14.apk",
+  "notes": "Botón «¿Ves algo mal?» para avisar de errores en las lecciones"
  }
 }
