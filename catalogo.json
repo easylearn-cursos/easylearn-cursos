@@ -225,6 +225,58 @@
     "Los grandes debates",
     "Leer una noticia, y caso final"
    ]
+  },
+  {
+   "id": "futamer-c1",
+   "area": "Fundamentos del fútbol americano",
+   "title": "Curso 1: Reglas y táctica desde cero",
+   "desc": "El fútbol americano desde cero con las reglas de la NFL 2026: downs, puntos, patadas, qué se puede hacer con el balón, faltas, árbitros, táctica básica y temporada.",
+   "lessons": 20,
+   "version": 1,
+   "size": 250933,
+   "sha256": "bf9a4866ac505a175ac7bc48952536a1f720d9633f77ccef5d5afc1fffe943f3",
+   "file": "cursos/futamer-c1-v1.json",
+   "colors": [
+    "#0067a5",
+    "#e87722",
+    "#2e8b57",
+    "#c8102e",
+    "#6a3d9a",
+    "#00857c"
+   ],
+   "topics": [
+    "El campo, el balón y la idea del juego",
+    "Los equipos: ataque, defensa y equipos especiales",
+    "Los downs: cuatro intentos para diez yardas",
+    "El reloj, los tiempos muertos y la prórroga",
+    "Cómo se anota",
+    "El kickoff y la patada corta",
+    "El punt, el field goal y la recepción libre",
+    "Pase adelante y pase atrás",
+    "Quién puede recibir y qué es un pase completo",
+    "Correr, bloquear y placar",
+    "Balón perdido, intercepción y fin de la jugada",
+    "El pañuelo amarillo y las faltas antes de sacar",
+    "Las faltas durante la jugada",
+    "Los árbitros, las señales y el vídeo",
+    "El ataque: formaciones, rutas y engaños",
+    "La defensa: frentes, coberturas y blitz",
+    "Decidir: cuarto down, dos puntos y reloj",
+    "Una serie completa, jugada a jugada",
+    "La temporada de la NFL y la Super Bowl",
+    "Fuera de la NFL: universitario e internacional"
+   ],
+   "notes": "Curso nuevo: reglas de la NFL 2026 y táctica básica",
+   "min": "1.13",
+   "tags": [
+    "Deporte",
+    "NFL",
+    "Super Bowl",
+    "touchdown",
+    "quarterback",
+    "táctica",
+    "reglamento"
+   ]
   }
  ],
  "updated": "2026-12-31",
